@@ -117,7 +117,7 @@ export const id = {
     termsTitle: 'Syarat Penggunaan Lookie',
     supportTitle: 'Bantuan Lookie',
     privacyDesc: 'Data apa yang Lookie simpan, untuk apa, dan cara menghapusnya.',
-    termsDesc: 'Syarat memakai Lookie, aplikasi melukis di udara untuk iPad.',
+    termsDesc: 'Syarat memakai Lookie, aplikasi melukis di udara untuk iPad dan iPhone.',
     supportDesc: 'Pertanyaan yang sering muncul tentang Lookie, dan cara menghubungi kami.',
     otherPages: 'Halaman lainnya',
   },
