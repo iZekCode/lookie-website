@@ -5,11 +5,11 @@ Tangerang, Banten, Indonesia.
 
 ## Pertanyaan yang sering diajukan
 
-**Kamera tidak mengenali tangan anak.** Pastikan ruangan cukup terang dan iPad berada di posisi yang stabil. Atur posisi anak agar tangan dan lengannya terlihat jelas di layar. Setelah itu, kepalkan tangan untuk mulai melukis. Jangan lupa pastikan Lookie sudah mendapat izin menggunakan kamera melalui Pengaturan iPad.
+**Kamera tidak mengenali tangan anak.** Pastikan ruangan cukup terang dan perangkat berada di posisi yang stabil. Atur posisi anak agar tangan dan lengannya terlihat jelas di layar. Setelah itu, kepalkan tangan untuk mulai melukis. Jangan lupa pastikan Lookie sudah mendapat izin menggunakan kamera melalui Pengaturan perangkat.
 
-**Bagaimana cara menghapus akun dan semua datanya?** Buka halaman Profil di aplikasi, lalu pilih Hapus Akun. Akun beserta semua lukisan, statistik, dan templat yang tersimpan di server kami akan ikut terhapus. Jika menggunakan Mode Tamu, menghapus aplikasi dari iPad akan menghapus data yang tersimpan di perangkat tersebut. Kamu juga bisa menghubungi kami melalui email untuk meminta bantuan.
+**Bagaimana cara menghapus akun dan semua datanya?** Buka halaman Profil di aplikasi, lalu pilih Hapus Akun. Akun beserta semua lukisan, statistik, dan templat yang tersimpan di server kami akan ikut terhapus. Jika menggunakan Mode Tamu, menghapus aplikasi dari perangkat akan menghapus data yang tersimpan di perangkat tersebut. Kamu juga bisa menghubungi kami melalui email untuk meminta bantuan.
 
-**Kenapa lukisan saya hilang setelah keluar dari akun?** Saat kamu keluar dari akun, lukisan yang tersimpan di iPad akan dihapus setelah proses pencadangan selesai. Ini dilakukan agar lukisan tidak tercampur dengan akun lain saat iPad digunakan bersama. Untuk melihat kembali lukisanmu, masuk menggunakan Apple ID yang sama.
+**Kenapa lukisan saya hilang setelah keluar dari akun?** Saat kamu keluar dari akun, lukisan yang tersimpan di perangkat akan dihapus setelah proses pencadangan selesai. Ini dilakukan agar lukisan tidak tercampur dengan akun lain saat perangkat digunakan bersama. Untuk melihat kembali lukisanmu, masuk menggunakan Apple ID yang sama.
 
 **Kenapa saya tidak bisa membuat template gambar?** Fitur pembuatan template membutuhkan akun yang sudah masuk melalui Masuk dengan Apple dan koneksi internet. Setiap akun memiliki batas pembuatan gambar harian. Jika batasnya sudah tercapai, kamu bisa mencoba lagi keesokan harinya.
 

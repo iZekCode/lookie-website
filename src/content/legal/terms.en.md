@@ -1,6 +1,6 @@
-**Last updated: 25 November 2026**
+**Last updated: 15 December 2026**
 
-These terms apply to anyone using Lookie, an iPad app that lets children paint by moving their hands and arms in the air. By tapping Start, a parent or guardian accepts these Terms of Use and the Privacy Policy on behalf of the child.
+These terms apply to anyone using Lookie, an iPad and iPhone app that lets children paint by moving their hands and arms in the air. By tapping Start, a parent or guardian accepts these Terms of Use and the Privacy Policy on behalf of the child.
 
 **Developer:** Little Crew  
 **Contact:** [littlecrewproject@gmail.com](mailto:littlecrewproject@gmail.com)
@@ -11,7 +11,7 @@ Lookie is designed for children to use with a parent or guardian. The parent or 
 
 ## 2. Accounts
 
-- Children can paint without creating an account. In this mode, paintings are stored only on the iPad being used.
+- Children can paint without creating an account. In this mode, paintings are stored only on the device being used.
 - Accounts are created through Sign in with Apple. Each account is for one child.
 - Make sure you keep using the same Apple ID. Paintings can only be restored using the same Apple ID. Using a different Apple ID or a different Hide My Email address will create a separate account.
 - Parents can delete the account at any time from the profile page.

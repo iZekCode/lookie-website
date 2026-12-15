@@ -1,6 +1,6 @@
-**Terakhir diperbarui: 25 November 2026**
+**Terakhir diperbarui: 15 Desember 2026**
 
-Syarat ini berlaku bagi siapa pun yang menggunakan Lookie, aplikasi melukis di udara untuk iPad. Dengan menekan tombol Mulai, orang tua atau wali menyetujui syarat penggunaan ini dan Kebijakan Privasi atas nama anak.
+Syarat ini berlaku bagi siapa pun yang menggunakan Lookie, aplikasi melukis di udara untuk iPad dan iPhone. Dengan menekan tombol Mulai, orang tua atau wali menyetujui syarat penggunaan ini dan Kebijakan Privasi atas nama anak.
 
 **Pengembang:** Little Crew  
 **Kontak:** [littlecrewproject@gmail.com](mailto:littlecrewproject@gmail.com)
@@ -11,7 +11,7 @@ Lookie ditujukan untuk anak yang menggunakan aplikasi bersama orang tua atau wal
 
 ## 2. Akun
 
-- Anak tetap bisa melukis tanpa membuat akun. Dalam mode ini, lukisan hanya tersimpan di iPad yang digunakan.
+- Anak tetap bisa melukis tanpa membuat akun. Dalam mode ini, lukisan hanya tersimpan di perangkat yang digunakan.
 - Akun dibuat melalui fitur Masuk dengan Apple. Satu akun hanya digunakan untuk satu anak.
 - Pastikan Apple ID yang digunakan tetap sama. Lukisan hanya dapat dipulihkan menggunakan Apple ID yang sama. Penggunaan Apple ID lain atau alamat email Sembunyikan Email Saya yang berbeda akan membuat akun baru.
 - Orang tua dapat menghapus akun kapan saja melalui halaman profil.
